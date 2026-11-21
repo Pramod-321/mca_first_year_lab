@@ -1,8 +1,17 @@
-print("hello world ")
+students = [
+    {"name": "Aarav", "marks": {"English": 78, "Maths": 85, "Science": 91}},
+    {"name": "Priya", "marks": {"English": 88, "Maths": 92, "Science": 84}},
+    {"name": "Rohan", "marks": {"English": 70, "Maths": 75, "Science": 80}}
+]
 
-### aprat from acadmics i enjoy playing kabbadi . i have also represented my university in the all
-
-###all india university games which held on indore.
-
-## i am excited to be here and looking forward to enjoy these two years getting 
-## to know everyone and making some good memories with all of you . 
+for student in students:
+    name = student["name"]
+    marks_dict = student["marks"]
+    
+    # Extract only the numeric marks
+    marks_list = list(marks_dict.values())
+    
+    # Calculate the average
+    average = sum(marks_list) / len(marks_list)
+    
+    print(f"{name}'s Marks: {marks_list} | Average: {average:.2f}")

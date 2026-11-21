@@ -1,4 +1,3 @@
-# pass represents a branch that will be completed later.
 choice = input("Enter yes or no: ")
 
 if choice == "yes":
