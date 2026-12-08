@@ -1,0 +1,8 @@
+names = ['Ajay', 'Vijay', 'Ganesh', 'Paresh', 'Mahesh']
+
+# Take index 0 (the first letter) of each word in the list
+# first_letters = [word[0] for word in names]
+# print(first_letters)
+
+first_letter=[word[0]for word in names]
+print(first_letter)
